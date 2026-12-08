@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fff6e9" />
+    <meta name="description" content="日本各地の声を聴いて、参加者のことばに出会うアーカイブ。" />
+    <title>声の地図帳｜日本各地の声を、聴いてみよう。</title>
+    <link rel="stylesheet" href="/css/style.css" />
+    <script type="module" src="/js/main.js"></script>
+  </head>
+  <body data-page="home">
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="声の地図帳 トップページ">
+        <span class="brand-mark" aria-hidden="true">声</span>
+        <span class="brand-name">声の地図帳<small>VOICE ATLAS</small></span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav">メニュー</button>
+      <nav class="primary-nav" id="primary-nav" aria-label="メインナビゲーション">
+        <a href="/">トップページ</a><a href="/ranking.html">分析ランキング</a><a href="/research.html">調査について</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span>VOICE ARCHIVE</span>　日本のどこかの、だれかの声</p>
+          <h1>日本各地の声を、<br /><span>聴いてみよう。</span></h1>
+          <p class="hero-lead">いつもの近況報告から見えてくる、<br class="desktop-only" />その人らしさと、土地の空気。</p>
+          <a class="button button-green" href="/research.html">調査について読む <span aria-hidden="true">↗</span></a>
+          <div class="hero-stamp" aria-hidden="true"><span>LISTEN<br />TOGETHER</span><b>♪</b></div>
+        </div>
+        <div class="hero-art" aria-label="日本各地の声をつなぐイメージ">
+          <div class="sun-disc"></div><span class="sound sound-one">♪</span><span class="sound sound-two">♫</span>
+          <div class="speech speech-a">最近どう？</div><div class="speech speech-b">元気だよ！</div>
+          <div class="flower flower-a">✿</div><div class="flower flower-b">✿</div>
+          <div class="art-caption">ひとりひとりの声が、<br />地図の上でつながっていく。</div>
+        </div>
+      </section>
+
+      <section class="map-section section-wrap" id="map" aria-labelledby="map-title">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span>FIND A VOICE</span>　地域から探す</p><h2 id="map-title">声のある場所へ。</h2></div>
+          <p class="section-note">音声のある都道府県のピンから<br class="desktop-only" />参加者一覧へ移動できます。</p>
+        </div>
+        <div class="map-board">
+          <div class="map-topline"><span>声の地図</span><span class="map-count" id="map-count">参加者を読み込み中</span></div>
+          <div class="map-layout">
+            <div class="map-illustration">
+              <div class="prefecture-map" id="prefecture-map" role="group" aria-label="録音データが登録された都道府県のピンを選ぶ">
+                <p class="map-loading">都道府県地図を読み込んでいます…</p>
+              </div>
+            </div>
+            <aside class="map-aside">
+              <span class="aside-star" aria-hidden="true">✳</span><p class="aside-kicker">A LITTLE MAP OF VOICES</p>
+              <h3>どの都道府県から<br />聴いてみる？</h3>
+              <p class="map-explainer" id="map-message">参加者の都道府県が登録されると、地図から選べます。</p>
+              <div class="region-list" id="region-list" aria-label="参加者のいる都道府県"></div>
+              <p class="map-legend"><span></span>参加者のいる都道府県</p>
+            </aside>
+          </div>
+          <div class="map-bottomline"><span>声が集まるたび、地図が少しずつ育ちます。</span><span>日本各地から、ひとつずつ。</span></div>
+        </div>
+      </section>
+
+      <section class="about-section section-wrap" id="about">
+        <div class="about-ornament" aria-hidden="true"><span>声</span><i>✿</i></div>
+        <div class="about-copy"><p class="eyebrow"><span>ABOUT THIS ARCHIVE</span>　このアーカイブについて</p><h2>声から、暮らしの<br />風景をのぞいてみる。</h2>
+          <p>「最近どう？」という何気ない問いかけ。その返事には、日々のことや、その人がいる場所の空気がそっとあらわれます。</p>
+          <p>声の地図帳は、日本各地の近況報告を集めて、声と言葉を記録するアーカイブです。ひとつの声から、その人のこと、地域のことに思いをめぐらせてみませんか。</p>
+          <a class="text-link" href="/research.html">調査について読む <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="about-note"><span>ひとつの声から<br />ひろがる地図。</span><b aria-hidden="true">♪</b></div>
+      </section>
+      <section class="invite-band"><span class="invite-sparkle" aria-hidden="true">✳</span><p>まだ知らない声に、出会いにいこう。</p><a href="/research.html" class="button button-pink">調査について <span aria-hidden="true">↗</span></a></section>
+    </main>
+    <footer class="site-footer"><a class="brand footer-brand" href="/"><span class="brand-mark">声</span><span class="brand-name">声の地図帳<small>VOICE ATLAS</small></span></a><nav aria-label="フッターナビゲーション"><a href="/">トップページ</a><a href="/ranking.html">分析ランキング</a><a href="/research.html">調査について</a></nav><small class="copyright">© 声の地図帳</small></footer>
+  </body>
+</html>

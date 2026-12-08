@@ -1,0 +1,72 @@
+[
+  {
+    "id": "participant01",
+    "prefecture": "京都府",
+    "audio": "public/audio/participant01.m4a"
+  },
+  {
+    "id": "participant02",
+    "prefecture": "京都府",
+    "audio": "public/audio/participant02.m4a"
+  },
+  {
+    "id": "participant03",
+    "prefecture": "山口県",
+    "audio": "public/audio/participant03.m4a"
+  },
+  {
+    "id": "participant04",
+    "prefecture": "大阪府",
+    "audio": "public/audio/participant04.m4a"
+  },
+  {
+    "id": "participant05",
+    "prefecture": "兵庫県",
+    "audio": "public/audio/participant05.m4a"
+  },
+  {
+    "id": "participant06",
+    "prefecture": "兵庫県",
+    "audio": "public/audio/participant06.m4a"
+  },
+  {
+    "id": "participant07",
+    "prefecture": "京都府",
+    "audio": "public/audio/participant07.m4a"
+  },
+  {
+    "id": "participant08",
+    "prefecture": "岡山県",
+    "audio": "public/audio/participant08.m4a"
+  },
+  {
+    "id": "participant09",
+    "prefecture": "大阪府",
+    "audio": "public/audio/participant09.m4a"
+  },
+  {
+    "id": "participant10",
+    "prefecture": "福井県",
+    "audio": "public/audio/participant10.m4a"
+  },
+  {
+    "id": "participant11",
+    "prefecture": "山口県",
+    "audio": "public/audio/participant11.m4a"
+  },
+  {
+    "id": "participant12",
+    "prefecture": "愛知県",
+    "audio": "public/audio/participant12.m4a"
+  },
+  {
+    "id": "participant13",
+    "prefecture": "滋賀県",
+    "audio": "public/audio/participant13.m4a"
+  },
+  {
+    "id": "participant14",
+    "prefecture": "静岡県",
+    "audio": "public/audio/participant14.m4a"
+  }
+]

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#fff6e9" />
+    <meta name="description" content="声の地図帳に登録された音声の録音時間と文字数ランキング。" />
+    <title>分析ランキング｜声の地図帳</title>
+    <link rel="stylesheet" href="/css/style.css" />
+    <script type="module" src="/js/main.js"></script>
+  </head>
+  <body data-page="ranking">
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="声の地図帳 トップページ">
+        <span class="brand-mark" aria-hidden="true">声</span>
+        <span class="brand-name">声の地図帳<small>VOICE ATLAS</small></span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav">メニュー</button>
+      <nav class="primary-nav" id="primary-nav" aria-label="メインナビゲーション">
+        <a href="/">トップページ</a><a href="/ranking.html" aria-current="page">分析ランキング</a><a href="/research.html">調査について</a>
+      </nav>
+    </header>
+    <main class="subpage ranking-page">
+      <nav class="breadcrumbs" aria-label="パンくずリスト"><a href="/">トップ</a><span>／</span><span>分析ランキング</span></nav>
+      <section class="subpage-hero ranking-hero">
+        <p class="eyebrow"><span>VOICE DATA</span>　分析ランキング</p>
+        <h1>声のちがいを、<br /><span>数字で眺める。</span></h1>
+        <p>録音時間と文字起こしをもとに、14人の近況報告を並べました。</p>
+        <p class="ranking-count" id="ranking-count">参加者データを読み込んでいます…</p>
+      </section>
+      <p class="sr-status" id="ranking-status" role="status" aria-live="polite"></p>
+      <div class="ranking-grid">
+        <section class="ranking-panel duration-panel" aria-labelledby="duration-title">
+          <header class="ranking-panel-heading"><span class="ranking-icon" aria-hidden="true">◷</span><div><p class="eyebrow"><span>01 / LENGTH</span></p><h2 id="duration-title">おしゃべり時間</h2></div></header>
+          <p class="ranking-description">音声ファイル全体の長さが長い順です。</p>
+          <ol class="ranking-list" id="duration-ranking" aria-label="おしゃべり時間ランキング"></ol>
+        </section>
+        <section class="ranking-panel rate-panel" aria-labelledby="rate-title">
+          <header class="ranking-panel-heading"><span class="ranking-icon" aria-hidden="true">✎</span><div><p class="eyebrow"><span>02 / CHARACTERS</span></p><h2 id="rate-title">1分間の発話文字数</h2></div></header>
+          <p class="ranking-description">文字起こし文字数 ÷ 録音時間（秒）× 60</p>
+          <ol class="ranking-list" id="rate-ranking" aria-label="1分間の発話文字数ランキング"></ol>
+        </section>
+      </div>
+      <aside class="ranking-note"><span aria-hidden="true">✳</span><p>文字数は句読点・空白・改行・記号を除いて計算しています。フィラーや繰り返し、数字、英字は含めています。発話文字数は音声全体の長さで割った値のため、沈黙を除いた実際の発話速度とは異なります。</p></aside>
+      <a class="button button-green page-back" href="/">← トップページへ戻る</a>
+    </main>
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="/"><span class="brand-mark">声</span><span class="brand-name">声の地図帳<small>VOICE ATLAS</small></span></a>
+      <nav aria-label="フッターナビゲーション"><a href="/">トップページ</a><a href="/ranking.html">分析ランキング</a><a href="/research.html">調査について</a></nav>
+      <small class="copyright">© 声の地図帳</small>
+    </footer>
+  </body>
+</html>
